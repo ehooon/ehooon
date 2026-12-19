@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning ML
 - 🤖 Contributing to ML infrastructure and model compression
 
-## Selected merged PRs
+## 我做的一些开源工作
 
 - [modelscope/ms-swift #10828 — Avoid copying full student vocabulary rows for top-k loss](https://github.com/modelscope/ms-swift/pull/10828)
 - [modelscope/mcore-bridge #183 — Fix two FP8-training issues](https://github.com/modelscope/mcore-bridge/pull/183)
